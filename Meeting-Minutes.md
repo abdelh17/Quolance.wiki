@@ -1,22 +1,29 @@
 # Iteration 1
 ## Meeting #1 : September 9
 ### Attendees : Full team
+### Absences: None
+### Note taker: Abdelkader
 ### Duration : 45 mins
 ### Discussion:
 - Selection of the project idea, with decisions made on basic features and user types
 - Decided that we would split the team into three sub teams that would work on separate features/sides of the platform. Team 1 (Abdelkader, Oussama, Zakaria), Team 2 (Adel, Chems, Francesco), Team3 (Abdelmalek, Ismail, Sathu) and Anes would be floating between the three.
 - Abdelkader is team lead.
 - Split the project proposal into different parts to complete it by the deadline.
+### Action items:
 - Abdelkader, Zakaria, Anes and Chems were tasked with evaluating different tools and frameworks to use in the project.
 
 ## Meeting #2 : September 14
 ### Attendees : Full team
+### Absences: None
+### Note taker: Abdelkader
 ### Duration : 30 mins
 ### Discussion:
 - The full team went over the project proposal and made some changes where needed. 
 
 ## Meeting #3 : September 18
 ### Attendees : Abdelkader, Anes, Chems, Zakaria
+### Absences: Abdelmalek, Oussama, Ismail, Sathu, Adel, Francesco
+### Note taker: Chems
 ### Duration : 2h
 ### Discussion:
 - It was decided that the team breakdown decided earlier (3 sub teams) would not work, at least not at the early stages of the development.
@@ -59,3 +66,7 @@ Disadvantages:
 - Spring Boot was selected because of the comfort the backend team has with it.
 - Did not want to try something new at this stage.
 - Will delegate the authentication to an external service, like Okta, to have a more secure authentication process.
+
+### Action items:
+- Set up repo and authentication (Abdelkader)
+- Find the DB that will be used (Anes, Zakaria)
