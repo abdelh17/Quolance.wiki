@@ -30,6 +30,8 @@ Advantages:
 - Easy way to structure the code, since classes can be easily associated to different layers (controllers, services, repository, ...)
 - Previous experience of backend team in a spring project, meaning our methods and ways of working will be reused and there is no need to reinvent new ways.
 - Lots of online documentation
+- Frontend will use React.
+- Still TBD: Database system that will be used.
 
 Cons:
 - Can be hard to setup.
