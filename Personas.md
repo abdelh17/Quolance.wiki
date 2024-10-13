@@ -1,6 +1,6 @@
 # Personas
 
-## 1. Freelancer Persona
+## 1. Freelancer
 - **Profile:** This user is skilled in a specific area (e.g., software development, graphic design, writing) and uses the platform to find work. They rely on the platform for exposure, project matching, and career growth.
 - **Goals:**
   - Find projects that match their skill set.
@@ -14,7 +14,7 @@
   - An intuitive profile builder that highlights their skills and past projects.
   - A trust-based system that secures payments and guarantees fairness.
 
-## 2. Client Persona (Employer/Business Owner)
+## 2. Client (Employer/Business Owner)
 - **Profile:** This user represents companies or individuals looking for freelancers to complete specific projects. They might be a small business owner, startup founder, or project manager needing on-demand talent.
 - **Goals:**
   - Post projects and attract the right freelancers.
@@ -28,7 +28,7 @@
   - A skill-based matching system that recommends the best freelancers.
   - A transparent rating and review system to verify freelancer credentials.
 
-## 3. Platform Administrator Persona
+## 3. Platform Administrator
 - **Profile:** This user manages the platform, overseeing all content, projects, and user interactions. They ensure the platform runs smoothly, handling support tickets and moderating content.
 - **Goals:**
   - Review and approve projects and freelancer profiles.
