@@ -15,7 +15,7 @@
 ## Meeting #2 : September 14
 ### Attendees : Full team
 ### Absences: None
-### Note taker: Abdelkader
+### Note taker: Adel
 ### Duration : 30 mins
 ### Discussion:
 - The full team went over the project proposal and made some changes where needed. 
@@ -70,3 +70,44 @@ Disadvantages:
 ### Action items:
 - Set up repo and authentication (Abdelkader)
 - Find the DB that will be used (Anes, Zakaria)
+
+# Iteration 2
+## Meeting #1 : October 2
+### Attendees : Full team
+### Absences: None
+### Note taker: Zakaria
+### Duration : 3 hours
+### Discussion:
+- Determined the requirements
+- Discussed the difficulty posed by Okta based authentication (Abdelkader)
+- Listed the user stories to be worked on in the project, mainly in the first release.
+- It was decided that for the first release, users should be able to register, add projects, submit proposals and select the final candidate. Obviously, this is subject to change.
+- Discussed who would work on which user stories and determined how to separate the load between members based on the external workload/ responsibilities of the team.
+- Made a basic domain model to be improved. 
+- Gave points to user stories
+- Speed the user stories into the different iterations (I2-I4) 
+- Discussed cicd/logging/containerization and when each should be implemented and by who.
+- Split the project proposal into different parts to complete it by the deadline.
+- Split the documentation workload across the team.
+- Decided to leave for later the discussion on logging and A/B testing, Beta testing
+### Action items:
+- Find a solution to the Okta issues, drop it if need be. (Abdelkader)
+- Complete the domain model/architecture (Chems)
+![IMG_7476](https://github.com/user-attachments/assets/b924e5e8-e78e-47b8-a530-35b09c987704)
+![IMG_7478](https://github.com/user-attachments/assets/788fd208-b111-4025-af93-46b06a152cc4)
+
+## Meeting #2 : September 12
+### Attendees : Abdelkader, Anes, Chems
+### Note taker: Abdelkader
+### Duration : 40 mins
+### Discussion:
+- Went through the problems faced with Okta
+1. Settings unclear about roles and profiles.
+2. API hard to use for authentication since some permissions are not available through the UI.
+3. Hosted authentication and registration pages are not customizable enough.
+4. Access token hard to get when using Okta.
+5. Documentation not up to date.
+
+- Decided to abandon Okta because it was too much trouble and we are running out of time. 
+- Decided to go back to basic Spring Security.
+
