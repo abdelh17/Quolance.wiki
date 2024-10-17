@@ -6,3 +6,4 @@ Quolance displays on posted projects the budget the client has for the project b
 
 In order to maintain our operations afloat, we have a few venues for generating income.
 - We will have areas in the platform that are dedicated to ads, where advertisers pay an amount to have an ad live for a defined duration. 
+- A subscription plan can be introduced, where some premium features that leverage the power of artificial intelligence can be deployed to give subscribing users a more personal experience.
