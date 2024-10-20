@@ -1,3 +1,7 @@
+**Below are the meeting minutes held throughout the duration of the project. Please note that the people that are absent from a meeting, are often NOT NEEDED to attend. For efficiency, not all meetings require the full team.**
+
+***
+
 # Iteration 1
 ## Meeting #1 : September 9
 ### Attendees : Full team
@@ -111,3 +115,13 @@ Disadvantages:
 - Decided to abandon Okta because it was too much trouble and we are running out of time. 
 - Decided to go back to basic Spring Security.
 
+# Iteration 3
+## Meeting #1 : October 20
+### Attendees : Abdelkader, Anes, Adel, Chems, Francesco, Ismail
+### Absences: Malek, Oussama, Sathu, Zakaria
+### Note taker:
+### Duration : 
+### Discussion:
+- 
+### Action items:
+- 
