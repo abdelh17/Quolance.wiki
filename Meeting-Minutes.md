@@ -125,3 +125,13 @@ Disadvantages:
 - 
 ### Action items:
 - 
+
+## Meeting #2 : October 21
+### Attendees : Abdelkader, Malek, Oussama, Sathu, Zakaria
+### Absences: Adel, Anes, Chems, Francesco, Ismail
+### Note taker:
+### Duration : 
+### Discussion:
+- 
+### Action items:
+- 
