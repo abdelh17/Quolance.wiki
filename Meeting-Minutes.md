@@ -119,12 +119,18 @@ Disadvantages:
 ## Meeting #1 : October 20
 ### Attendees : Abdelkader, Anes, Adel, Chems, Francesco, Ismail
 ### Absences: Malek, Oussama, Sathu, Zakaria
-### Note taker:
-### Duration : 
+### Note taker: Abdelkader
+### Duration : 1h30
 ### Discussion:
-- 
+- Frontend meeting.
+- Split the tasks for iteration 3 and redefined our priorities.
+- Discussed the availabilities of the team.
+- **Anes** demoed how to use a template for code consistency in the frontend
+- **Abdel** demoed how to use GitHub issues
+
 ### Action items:
-- 
+- Make a document to explain how to run the backend (**Abdel**)
+- Setup postman suite (**Abdel**)
 
 ## Meeting #2 : October 21
 ### Attendees : Abdelkader, Malek, Oussama, Sathu, Zakaria
