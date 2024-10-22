@@ -135,9 +135,14 @@ Disadvantages:
 ## Meeting #2 : October 21
 ### Attendees : Abdelkader, Malek, Oussama, Sathu, Zakaria
 ### Absences: Adel, Anes, Chems, Francesco, Ismail
-### Note taker:
-### Duration : 
-### Discussion:
-- 
+### Note taker: Oussama
+### Duration: 1h  
+### Discussion: 
+- Discussed how to setup everyone's environment
+- Went over what has already been implemented (authentication)
+- Discussed the limitations of Postman that can only have 3 people in a team in the free tier.
+- Went over how to use Swagger UI.
+- Split the backend tasks between the team.
 ### Action items:
-- 
+- **Oussama** to implement the class diagram ASAP
+- **Zakaria** to find a solution to the Postman problem. (Probably will save the suite on every change and send it in the dedicated Discord channel)
