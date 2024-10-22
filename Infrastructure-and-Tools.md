@@ -7,6 +7,7 @@ This section provides a breakdown of the infrastructure and tools required for d
 - **Backend:**  
   - Language: Java
   - Framework: Spring Boot
+  - Package Managment: Apache Maven
 
 - **Frontend:**  
   - Language: TypeScript  
@@ -22,27 +23,30 @@ This section provides a breakdown of the infrastructure and tools required for d
 - **Primary Database:** PostgreSQL
 - **In-memory Caching:** Redis
 
-## 4. Libraries and Dependencies
+## 4. Security
+- **Authentication:** Okta for Single Sign-On (SSO) to ensure secure access.
+
+## 5. Libraries and Dependencies
 - **Testing:** JUnit / Mockito for unit tests; Cypress for end-to-end tests  
 - **Logging and Monitoring:** Datadog for system health monitoring and alerts
 - **API Documentation:** Swagger UI to generate API documentation
 
-## 5. Deployment Tools
+## 6. Deployment Tools
 - **Container Orchestration:** Kubernetes
 - **Hosting Platform:** AWS 
 - **CI/CD Pipelines:** GitHub Actions configured for automated builds, tests, and deployments
 
-## 6. Project Management Tools
+## 7. Project Management Tools
 - **Issue Tracking:** GitHub and Jira Issues for tracking tasks and stories  
 - **Documentation:** GitHub Wiki for project documentation  
 - **Communication:** Discord for team communication and updates  
 
-## 7. Development Workflow
+## 8. Development Workflow
 - **Branching Strategy:** Trunk-based development  
 - **Code Review:** Pull requests on GitHub, with assigned reviewers and approval checks  
 - **Automated Testing:** Triggered by each pull request using GitHub Actions
 
-## 8. Naming Conventions  
+## 9. Naming Conventions  
 - **Repositories:** Use CamelCase for naming repositories (e.g., `MyProjectRepo`).  
 - **Branches:** Use meaningful branch names, such as `feature/login-page` or `fix/bug-101`.  
 - **Commits:** Follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) guidelines:  
