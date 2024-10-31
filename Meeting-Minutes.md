@@ -146,3 +146,19 @@ Disadvantages:
 ### Action items:
 - **Oussama** to implement the class diagram ASAP
 - **Zakaria** to find a solution to the Postman problem. (Probably will save the suite on every change and send it in the dedicated Discord channel)
+
+# Iteration 4
+## Meeting #1 : October 30
+### Attendees : Abdelkader, Adel, Anes, Chems, Francesco, Ismail, Malek, Zakaria
+### Absences: Oussama, Sathu
+### Note taker: Francesco
+### Duration : 3 hours
+### Discussion:
+- Confirmed the scope of the work for the first release (ie. functionalities that will be implemented)
+- Decided to host the system if we have the time
+- Decided to target 3 days before the release date to complete the development work, leaving us buffer dates to handle bugs (if any) and make any adjustments/corrections necessary
+- Discussed the flow of events in the application.
+- Decided the fields that will be used in the most important entities.
+- Got confirmation from **Chems** that the authentication is being reworked both at the frontend and backend to have OAuth2
+### Action items:
+- Continue the development
