@@ -161,4 +161,7 @@ Disadvantages:
 - Decided the fields that will be used in the most important entities.
 - Got confirmation from **Chems** that the authentication is being reworked both at the frontend and backend to have OAuth2
 ### Action items:
-- Continue the development
+- Continue the development. 
+![F5AD2C1D-8732-42BF-B51C-D4B43538854D_1_105_c](https://github.com/user-attachments/assets/67071ece-7abb-49b4-83fb-ff83d2bd897e)
+
+![BC3122B1-34CE-4870-A740-E482855AACA0_1_105_c](https://github.com/user-attachments/assets/343f569a-a082-4d47-8d69-b8ac6e884d6d)
