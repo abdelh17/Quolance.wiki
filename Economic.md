@@ -1,9 +1,12 @@
 # Economic
 
-Quolance's main objective is not to gain financial profit. We are mainly a platform that aims to help independent freelancers find projects to work on, helping other members of the community who need technological services. 
+Quolance's primary goal is to support independent freelancers by connecting them with clients who need technological services, fostering a community that enables meaningful project collaborations.
 
-Quolance displays on posted projects the budget the client has for the project but does not handle payments between parties. We give the flexibility to the client and the freelancer to find a solution independently from us, either through the messaging part of the platform, through email or any other communication method. 
+Quolance displays clients' project budgets transparently but does not facilitate payments directly, allowing clients and freelancers to agree on payment methods independently—whether through the platform's messaging, email, or another communication channel.
 
-In order to maintain our operations afloat, we have a few venues for generating income.
-- We will have areas in the platform that are dedicated to ads, where advertisers pay an amount to have an ad live for a defined duration. 
-- A subscription plan can be introduced, where some premium features that leverage the power of artificial intelligence can be deployed to give subscribing users a more personal experience.
+To sustain our platform and services, we have a few income sources.
+- **Advertisements**: Designated areas on the platform where sponsors can pay to promote their services for a set duration.
+- **Subscription Plan**: Premium features powered by AI to enhance user experience, available to subscribers.
+- **Extended Posting Visibility**: Clients can pay to keep their project postings visible for a longer time.
+- **Project Boosting**: Clients can pay to increase the visibility of their projects within the platform.
+- **Featured Freelancer Profiles**: Freelancers can pay to have their profiles highlighted for greater exposure and better opportunities.
