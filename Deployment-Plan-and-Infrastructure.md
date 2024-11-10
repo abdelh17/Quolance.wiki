@@ -11,3 +11,5 @@ Family and/or friends will get to try the platform sometime between Release 1 (n
 A beta release is to be planned later on in the project.
 
 **Deployment diagram**
+
+![deploymentdiagram](https://github.com/user-attachments/assets/a5ad2f4f-ed2b-4afa-848c-98020f7a6adf)
