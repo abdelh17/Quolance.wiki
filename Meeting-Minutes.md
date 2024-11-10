@@ -165,3 +165,45 @@ Disadvantages:
 ![F5AD2C1D-8732-42BF-B51C-D4B43538854D_1_105_c](https://github.com/user-attachments/assets/67071ece-7abb-49b4-83fb-ff83d2bd897e)
 
 ![BC3122B1-34CE-4870-A740-E482855AACA0_1_105_c](https://github.com/user-attachments/assets/343f569a-a082-4d47-8d69-b8ac6e884d6d)
+
+## Meeting #2 : October 31
+### Attendees : Abdelkader, Malek, Zakaria, Oussama, Sathu
+### Absences: Adel, Anes, Chems, Francesco, Ismail
+### Note taker: Malek
+### Duration : 30 minutes
+### Discussion:
+- Backend team was brought up to date with the discussion the frontend team had the night before.
+### Action items:
+- Continue the development. 
+
+## Meeting #3 : November 1
+### Attendees : Adel, Anes, Chems, Francesco, Ismail
+### Absences: Abdelkader, Malek, Zakaria, Oussama, Sathu
+### Note taker: Anes
+### Duration : 90 minutes
+### Discussion:
+- Chems demoed authentication.
+- More guidelines about the UI and components to use were given.
+### Action items:
+- Continue the development. 
+
+## Meeting #4 : November 7
+### Attendees : Anes, Abdelkader, Chems, Zakaria
+### Absences: Adel, Francesco, Malek, Ismail, Oussama, Sathu
+### Note taker: Abdelkader
+### Duration : 60 minutes
+### Discussion:
+- Desired features of the release 2.
+- How we will separate the work among the team
+- What to do in case we have teammates that are struggling.
+- Verified that not much of the development for iteration 4 is left to do.
+- We decided that for release 2:
+    - The entire process from the moment a project is created to the moment a freelancer accepts an offer should be complete. This means all the possible workflows when statuses are changes, applications/projects are cancelled and more. 
+    - The entire authentication system needs to be completed. This means making sure OAuth2 with external providers is fully functional.
+    - The email sending system needs to be completed and emails sent when various actions happen on the platform. (Account creation, admin notification of new projects, password reset and more)
+    - The testing, particularly in the backend needs to be reworked to make use of mocks and not use real DBs.
+    - On site notification system with websockets.
+    - Improvement of the UI, to have everything accessible from the user viewpoint without having to navigate to hidden URLs.
+    - Start planning for the rollout of AI features.
+### Action items:
+- Continue the development. 
