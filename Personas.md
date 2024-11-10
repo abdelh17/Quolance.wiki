@@ -1,7 +1,7 @@
 # Personas
 
 ## 1. Freelancer
-- **Profile:** This user is skilled in a specific area (e.g., software development, graphic design, writing) and uses the platform to find work. They rely on the platform for exposure, project matching, and career growth.
+- **Profile:** This user is skilled in a specific area (e.g., software development, graphic design, writing) and uses the platform to find project opportunities. They rely on the platform for exposure, project matching, and career growth.
 - **Goals:**
   - Find projects that match their skill set.
   - Improve their profile visibility through AI suggestions.
@@ -11,8 +11,9 @@
   - Difficulty standing out among many freelancers.
   - Challenges with negotiating project terms and ensuring payment security.
 - **Needs:**
-  - An intuitive profile builder that highlights their skills and past projects.
-  - A trust-based system that secures payments and guarantees fairness.
+  - A transparent system for collecting and displaying client feedback to enhance reputation.
+  - Built-in communication channels with features like scheduling, document sharing, and progress tracking to streamline project discussions and updates.
+  - Customized recommendations for projects that align with their skills, interests, and previous work history.
 
 ## 2. Client (Employer/Business Owner)
 - **Profile:** This user represents companies or individuals looking for freelancers to complete specific projects. They might be a small business owner, startup founder, or project manager needing on-demand talent.
@@ -32,7 +33,7 @@
 - **Profile:** This user manages the platform, overseeing all content, projects, and user interactions. They ensure the platform runs smoothly, handling support tickets and moderating content.
 - **Goals:**
   - Review and approve projects and freelancer profiles.
-  - Resolve disputes between freelancers and clients.
+  - Resolve tickets submitted by clients or freelancers.
   - Moderate and ensure the platform adheres to its guidelines.
 - **Pain Points:**
   - Managing a large volume of support requests and disputes.
