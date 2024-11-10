@@ -4,38 +4,9 @@
   - CamelCase for variable names
   - Class type (repository, service, controller, dto ) appended to the principal class name.   
     EX: UserRepository, UserService, UserController, UserDto
+  - Function, methods and variables have a descriptive name, where the first letter is not capitalized. (ex `getProjectByClientId()`)
+  - Enumerated values are capitalized. (Example for project status: `PENDING`, `APPROVED`, `REJECTED_AUTOMATICALLY`)
 
-### Commit Structure
-
-We use conventional commit messages to automate versioning and changelog generation. Each commit message should be structured as follows:
-
-```
-<type>[optional scope]: <description>
-
-[optional body]
-
-[optional footer(s)]
-```
-
-#### Types
-
-- `feat`: A new feature
-- `fix`: A bug fix
-- `docs`: Documentation only changes
-- `style`: Changes that do not affect the meaning of the code
-- `refactor`: A code change that neither fixes a bug nor adds a feature
-- `perf`: A code change that improves performance
-- `test`: Adding missing tests or correcting existing tests
-- `chore`: Changes to the build process or auxiliary tools and libraries
-- `ci`: Changes to our CI configuration files and scripts
-- `vercel`: Changes related to Vercel deployment
-
-#### Example
-
-```
-feat: add new button component
-
-This new button component includes hover and focus states.
-
-Closes #123
-```
+### Branch names and pull requests
+  - Branches and pull requests must contain the work type (backend/frontend/bug) and the associated issue number.
+  - Example: [[Frontend] #59: make UI for client can select candidate on a project](https://github.com/abdelh17/Quolance/pull/97)
