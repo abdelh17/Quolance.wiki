@@ -11,18 +11,16 @@ Quolance plans to differentiate itself from other freelancer platforms by integr
 - Detect and block suspicious or inappropriate content
 - Match freelancers to relevant projects
 - Provide profile improvement suggestions
-- Offer real-time industry insights
 - Include a chatbot for user assistance  
-  *(ML User Story 1, 2, 3, 4, 5, 6, 7)*
 
 Improper implementation of this technology could be disastrous, as competitors with better approaches may render the platform irrelevant.
 
 ### Risks of Improper Platform Use
 
 Quolance must prevent clients from:
-- Posting irrelevant or low-quality projects
 - Using the platform as a job board for traditional job offers instead of freelance opportunities
 - Advertising or selling products  
+- Posting irrelevant or low-quality projects
 
 These actions can quickly escalate into a toxic environment that would negatively impact all parties involved. To minimize these risks, the platform will use a combination of human and ML model verification as specified above.
 
@@ -30,7 +28,7 @@ Admins will have the ability to:
 - Ban users who repeatedly violate platform rules
 - Cancel projects that breach the platform’s guidelines
 - Manually verify and approve project postings to ensure quality and accuracy  
-  *(Admin User Story 1, 2, 3)*
+  *(Admin User Story [#9](https://github.com/abdelh17/Quolance/issues/9)*
 
 ### Intellectual Property (IP) Risks
 
