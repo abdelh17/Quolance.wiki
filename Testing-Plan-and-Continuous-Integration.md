@@ -6,22 +6,16 @@ To ensure the platform delivers a high-quality experience for both freelancers a
 
 ### Unit Testing:
 
-Focus on individual components, services, and utility functions in both the frontend (React) and backend (Spring Boot).
-React components will be tested using libraries like Jest and React Testing Library to validate user interface logic, state management, and rendering behavior.
-Spring Boot services and controllers will be tested using JUnit and Mockito to validate business logic and service interactions.
+Focus on individual components, services, and utility functions in both the frontend (React) and backend (Spring Boot). Spring Boot services and controllers will be tested using JUnit and Mockito to validate business logic and service interactions.
 
 ### Integration Testing:
 
 Ensure that different modules (e.g., frontend-backend communication) work together seamlessly.
 End-to-end tests using tools like Cypress or Selenium will validate that workflows on the platform (such as project creation, bidding, and payments) function correctly.
 
-### API Testing via Swagger:
+### API Testing via Swagger and Postman:
 
-Automated testing of REST APIs using tools like Postman, Swagger or REST Assured will ensure that the backend endpoints handle requests and return correct responses, even under edge cases.
-
-### Security Testing:
-
-Penetration testing and vulnerability scans will be performed to identify and address potential security risks, ensuring that user data is protected.
+Automated testing of REST APIs using tools like Postman and Swagger will ensure that the backend endpoints handle requests and return correct responses, even under edge cases.
 
 ### User Acceptance Testing (UAT):
 
@@ -37,7 +31,7 @@ Every new code commit will trigger automated builds and run unit tests, ensuring
 
 ### Automated Testing:
 
-The pipeline will run the entire suite of unit, integration, and API tests automatically. If any tests fail, the build will stop, and the issues will be reported to the developers immediately.
+The pipeline will run the entire suite of unit and integration tests automatically. If any tests fail, the build will stop, and the issues will be reported to the developers immediately, preventing the code from being merged with the main branch.
 
 ### Code Quality and Linting:
 
