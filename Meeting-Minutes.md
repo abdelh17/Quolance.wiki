@@ -4,11 +4,11 @@
 
 # Iteration 1
 ## Meeting #1: September 9
-#### Attendees: Full team
-#### Absences: None
-#### Note taker: Abdelkader
-#### Duration: 45 mins
-#### Discussion:
+### Attendees: Full team
+### Absences: None
+### Note taker: Abdelkader
+### Duration: 45 mins
+### Discussion:
 - Selection of the project idea, with decisions made on basic features and user types
 - Decided that we would split the team into three sub teams that would work on separate features/sides of the platform. Team 1 (Abdelkader, Oussama, Zakaria), Team 2 (Adel, Chems, Francesco), Team3 (Abdelmalek, Ismail, Sathu) and Anes would be floating between the three.
 - Abdelkader is team lead.
