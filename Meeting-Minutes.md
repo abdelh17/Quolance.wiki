@@ -151,18 +151,18 @@
 
 # Iteration 4
 ## Meeting #1: October 30
-### Attendees: Abdelkader, Adel, Anes, Chems, Francesco, Ismail, Malek, Zakaria
-### Absences: Oussama, Sathu
-### Note taker: Francesco
-### Duration: 3 hours
-### Discussion:
+**Attendees: Abdelkader, Adel, Anes, Chems, Francesco, Ismail, Malek, Zakaria**  
+**Absences: Oussama, Sathu**  
+**Note taker: Francesco**  
+**Duration: 3 hours**  
+**Discussion:**  
 - Confirmed the scope of the work for the first release (ie. functionalities that will be implemented)
 - Decided to host the system if we have the time
 - Decided to target 3 days before the release date to complete the development work, leaving us buffer dates to handle bugs (if any) and make any adjustments/corrections necessary
 - Discussed the flow of events in the application.
 - Decided the fields that will be used in the most important entities.
 - Got confirmation from **Chems** that the authentication is being reworked both at the frontend and backend to have OAuth2
-### Action items:
+**Action items:**  
 - Continue the development.
   ![F5AD2C1D-8732-42BF-B51C-D4B43538854D_1_105_c](https://github.com/user-attachments/assets/67071ece-7abb-49b4-83fb-ff83d2bd897e)
 
@@ -220,39 +220,40 @@
 **Note taker: Ismail**  
 **Duration: 2h**  
 **Discussion:**  
+Task distribution for iteration 5.
 Discussion on business requirements:
-###### Project Details
-1. **Expiration**:
-    - A project expires 1 week after creation (default).
-    - Upon expiration, the project status changes to **closed**.
-    - After being closed, it remains **publicly visible** for 3 additional days.
+1. **Project Details**
+   1. **Expiration**:
+       - A project expires 1 week after creation (default).
+       - Upon expiration, the project status changes to **closed**.
+       - After being closed, it remains **publicly visible** for 3 additional days.
 
-2. **Project Status**:
-    - Possible statuses: **pending**, **rejected**, **open**, **closed**.
-    - Once **closed**, a project cannot be reopened.
+   2. **Project Status**:
+       - Possible statuses: **pending**, **rejected**, **open**, **closed**.
+       - Once **closed**, a project cannot be reopened.
 
-3. **Visibility**:
-    - **Client (owner)**: Can view projects with all statuses.
-    - **Freelancers/Public**: Can only view projects that are **open** or **closed**.
+   3. **Visibility**:
+       - **Client (owner)**: Can view projects with all statuses.
+       - **Freelancers/Public**: Can only view projects that are **open** or **closed**.
 
-###### Freelancer Selection & Communication
-4. **Freelancer Selection**:
-    - A client can select **only 1 freelancer** per project.
-    - Once a freelancer is selected, the project is **closed**.
-    - Clients can view and contact multiple freelancers before making a selection.
+2. **Freelancer Selection & Communication**
+   1. **Freelancer Selection**:
+       - A client can select **only 1 freelancer** per project.
+       - Once a freelancer is selected, the project is **closed**.
+       - Clients can view and contact multiple freelancers before making a selection.
 
-5. **Manual Closing**:
-    - A client can manually **close** a project.
-    - Projects cannot be modified once they are **open** (approved).
+   2. **Manual Closing**:
+       - A client can manually **close** a project.
+       - Projects cannot be modified once they are **open** (approved).
 
-###### Information Access
-6. **Access Control**:
-    - **Client**: Can view freelancer information.
-    - **Freelancer**: Can view client information **only if selected** for the project.
+3. **Information Access**
+   1. **Access Control**:
+       - **Client**: Can view freelancer information.
+       - **Freelancer**: Can view client information **only if selected** for the project.
 
-###### Application Management
-7. **Application Status**:
-    - Possible statuses: **applied**, **accepted**, **rejected**.
-    - Once submitted, a freelancer's application **cannot be modified**.
-    - Freelancers can **delete** their application (via DELETE HTTP).
-    - To update an application, the freelancer must **delete** the existing one and **submit a new** application.
+4. **Application Management**
+   1. **Application Status**:
+       - Possible statuses: **applied**, **accepted**, **rejected**.
+       - Once submitted, a freelancer's application **cannot be modified**.
+       - Freelancers can **delete** their application (via DELETE HTTP).
+       - To update an application, the freelancer must **delete** the existing one and **submit a new** application.
