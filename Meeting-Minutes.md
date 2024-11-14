@@ -215,9 +215,8 @@ Disadvantages:
 ### Note taker:
 ### Duration:
 ### Discussion: 
-- Iteration 5 business requirements:
 
-#### Project Details
+#### Iteration 5 - business requirements:
 1. **Expiration**:
    - A project expires 1 week after creation (default).
    - Upon expiration, the project status changes to **closed**.
