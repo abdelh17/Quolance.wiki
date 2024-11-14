@@ -217,6 +217,8 @@ Disadvantages:
 ### Discussion: 
 
 #### Iteration 5 - business requirements:
+
+##### Project Details
 1. **Expiration**:
    - A project expires 1 week after creation (default).
    - Upon expiration, the project status changes to **closed**.
@@ -230,7 +232,7 @@ Disadvantages:
    - **Client (owner)**: Can view projects with all statuses.
    - **Freelancers/Public**: Can only view projects that are **open** or **closed**.
 
-#### Freelancer Selection & Communication
+##### Freelancer Selection & Communication
 4. **Freelancer Selection**:
    - A client can select **only 1 freelancer** per project.
    - Once a freelancer is selected, the project is **closed**.
@@ -240,12 +242,12 @@ Disadvantages:
    - A client can manually **close** a project.
    - Projects cannot be modified once they are **open** (approved).
 
-#### Information Access
+##### Information Access
 6. **Access Control**:
    - **Client**: Can view freelancer information.
    - **Freelancer**: Can view client information **only if selected** for the project.
 
-#### Application Management
+##### Application Management
 7. **Application Status**:
    - Possible statuses: **applied**, **accepted**, **rejected**.
    - Once submitted, a freelancer's application **cannot be modified**.
