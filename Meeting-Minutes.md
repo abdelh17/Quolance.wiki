@@ -4,11 +4,11 @@
 
 # Iteration 1
 ## Meeting #1: September 9
-### Attendees: Full team
-### Absences: None
-### Note taker: Abdelkader
-### Duration: 45 mins
-### Discussion:
+**Attendees: Full team**  
+**Absences: None**  
+**Note taker: Abdelkader**  
+**Duration: 45 mins**  
+**Discussion:**
 - Selection of the project idea, with decisions made on basic features and user types
 - Decided that we would split the team into three sub teams that would work on separate features/sides of the platform. Team 1 (Abdelkader, Oussama, Zakaria), Team 2 (Adel, Chems, Francesco), Team3 (Abdelmalek, Ismail, Sathu) and Anes would be floating between the three.
 - Abdelkader is team lead.
@@ -17,94 +17,95 @@
 - Abdelkader, Zakaria, Anes and Chems were tasked with evaluating different tools and frameworks to use in the project.
 
 ## Meeting #2: September 14
-### Attendees: Full team
-### Absences: None
-### Note taker: Adel
-### Duration: 30 mins
-### Discussion:
-- The full team went over the project proposal and made some changes where needed. 
+**Attendees: Full team**  
+**Absences: None**  
+**Note taker: Adel**  
+**Duration: 30 mins**  
+**Discussion:**  
+- The full team went over the project proposal and made some changes where needed.
 ## Meeting #3: September 18
-### Attendees: Abdelkader, Anes, Chems, Zakaria
-### Absences: Abdelmalek, Oussama, Ismail, Sathu, Adel, Francesco
-### Note taker: Chems
-### Duration: 2h
+ **Attendees: Abdelkader, Anes, Chems, Zakaria**  
+**Absences: Abdelmalek, Oussama, Ismail, Sathu, Adel, Francesco**  
+**Note taker: Chems**  
+**Duration: 2h**  
 
-### Discussion:
+**Discussion:**
 - It was decided that the team breakdown decided earlier (3 sub teams) would not work, at least not at the early stages of the development.
 - It was decided that the team will be split into backend and frontend for development, with Anes, Chems, Francesco, Adel and Ismail in the frontend, and Abdelkader, Abdelmalek, Oussama, Sathu and Zakaria in the backend.
 - Abdelkader is lead in backend and Chems is lead in frontend.
 
-### Frameworks debated:
-#### Spring Boot:
-Advantages:
-- The people that will mostly touch the backend are fluent in Spring, and it is not new to them.
-- Easy way to structure the code, since classes can be easily associated to different layers (controllers, services, repository, ...)
-- Previous experience of backend team in a spring project, meaning our methods and ways of working will be reused and there is no need to reinvent new ways.
-- Lots of online documentation
-- Frontend will use React.
-- Still TBD: Database system that will be used.
+**Frameworks debated:**
+1. Spring Boot:  
+   - Advantages:  
+     - The people that will mostly touch the backend are fluent in Spring, and it is not new to them.
+     - Easy way to structure the code, since classes can be easily associated to different layers (controllers, services, repository, ...)
+     - Previous experience of backend team in a spring project, meaning our methods and ways of working will be reused and there is no need to reinvent new ways.
+     - Lots of online documentation
+     - Frontend will use React.
+     - Still TBD: Database system that will be used.
 
-Cons:
-- Can be hard to setup.
-- A lot happens in the background that we do not know of, example with Spring Security.
+   - Disadvantages:  
+     - Can be hard to setup.
+     - A lot happens in the background that we do not know of, example with Spring Security.
+     - 
+2. Express:
+   - Advantages:
+     - Can be used by everyone in the team.
 
-#### Express:
-Advantages:
-- Can be used by everyone in the team.
+   - Disadvantages:
+     - New technology for those working in the backend.
 
-Disadvantages:
-- New technology for those working in the backend.
+3. Django: 
+   - Advantages:
+      - Django provides us with an admin page to handle DB operations and more.
+      - Easy to set up authentication
+      - Lots of online documentation
+      - Easy to integrate external tools like Supabase for the database and user authentication.
 
-#### Django:
-Advantages:
-- Django provides us with an admin page to handle DB operations and more.
-- Easy to set up authentication
-- Lots of online documentation
-- Easy to integrate external tools like Supabase for the database and user authentication.
+   - Disadvantages:
+     - Does not promote a good separation of code.
+     - New technology for most of the team, including the backend team.
 
-Disadvantages:
-- Does not promote a good separation of code. 
-- New technology for most of the team, including the backend team.
-
-#### Conclusion
+**Conclusion**
 - Spring Boot was selected because of the comfort the backend team has with it.
 - Did not want to try something new at this stage.
 - Will delegate the authentication to an external service, like Okta, to have a more secure authentication process.
 
-### Action items:
+**Action items:**
 - Set up repo and authentication (Abdelkader)
 - Find the DB that will be used (Anes, Zakaria)
 
 # Iteration 2
 ## Meeting #1: October 2
-### Attendees: Full team
-### Absences: None
-### Note taker: Zakaria
-### Duration: 3 hours
-### Discussion:
+**Attendees: Full team**  
+**Absences: None**  
+**Note taker: Zakaria**  
+**Duration: 3 hours**  
+**Discussion:**  
 - Determined the requirements
 - Discussed the difficulty posed by Okta based authentication (Abdelkader)
 - Listed the user stories to be worked on in the project, mainly in the first release.
 - It was decided that for the first release, users should be able to register, add projects, submit proposals and select the final candidate. Obviously, this is subject to change.
 - Discussed who would work on which user stories and determined how to separate the load between members based on the external workload/ responsibilities of the team.
-- Made a basic domain model to be improved. 
+- Made a basic domain model to be improved.
 - Gave points to user stories
-- Speed the user stories into the different iterations (I2-I4) 
+- Speed the user stories into the different iterations (I2-I4)
 - Discussed cicd/logging/containerization and when each should be implemented and by who.
 - Split the project proposal into different parts to complete it by the deadline.
 - Split the documentation workload across the team.
-- Decided to leave for later the discussion on logging and A/B testing, Beta testing
-### Action items:
+- Decided to leave for later the discussion on logging and A/B testing, Beta testing.  
+
+**Action items:**  
 - Find a solution to the Okta issues, drop it if need be. (Abdelkader)
 - Complete the domain model/architecture (Chems)
-![IMG_7476](https://github.com/user-attachments/assets/b924e5e8-e78e-47b8-a530-35b09c987704)
-![IMG_7478](https://github.com/user-attachments/assets/788fd208-b111-4025-af93-46b06a152cc4)
+  ![IMG_7476](https://github.com/user-attachments/assets/b924e5e8-e78e-47b8-a530-35b09c987704)
+  ![IMG_7478](https://github.com/user-attachments/assets/788fd208-b111-4025-af93-46b06a152cc4)
 
 ## Meeting #2: September 12
-### Attendees: Abdelkader, Anes, Chems
-### Note taker: Abdelkader
-### Duration: 40 mins
-### Discussion:
+**Attendees: Abdelkader, Anes, Chems**  
+**Note taker: Abdelkader**  
+**Duration: 40 mins**  
+**Discussion:**  
 - Went through the problems faced with Okta
 1. Settings unclear about roles and profiles.
 2. API hard to use for authentication since some permissions are not available through the UI.
@@ -112,38 +113,39 @@ Disadvantages:
 4. Access token hard to get when using Okta.
 5. Documentation not up to date.
 
-- Decided to abandon Okta because it was too much trouble and we are running out of time. 
+- Decided to abandon Okta because it was too much trouble and we are running out of time.
 - Decided to go back to basic Spring Security.
 
 # Iteration 3
 ## Meeting #1: October 20
-### Attendees: Abdelkader, Anes, Adel, Chems, Francesco, Ismail
-### Absences: Malek, Oussama, Sathu, Zakaria
-### Note taker: Abdelkader
-### Duration: 1h30
-### Discussion:
+**Attendees: Abdelkader, Anes, Adel, Chems, Francesco, Ismail**  
+**Absences: Malek, Oussama, Sathu, Zakaria**  
+**Note taker: Abdelkader**  
+**Duration: 1h30**  
+**Discussion:**  
 - Frontend meeting.
 - Split the tasks for iteration 3 and redefined our priorities.
 - Discussed the availabilities of the team.
 - **Anes** demoed how to use a template for code consistency in the frontend
 - **Abdel** demoed how to use GitHub issues
 
-### Action items:
+**Action items:**  
 - Make a document to explain how to run the backend (**Abdel**)
 - Setup postman suite (**Abdel**)
 
 ## Meeting #2: October 21
-### Attendees: Abdelkader, Malek, Oussama, Sathu, Zakaria
-### Absences: Adel, Anes, Chems, Francesco, Ismail
-### Note taker: Oussama
-### Duration: 1h  
-### Discussion: 
+**Attendees: Abdelkader, Malek, Oussama, Sathu, Zakaria**  
+**Absences: Adel, Anes, Chems, Francesco, Ismail**  
+**Note taker: Oussama**  
+**Duration: 1h**  
+**Discussion:**  
 - Discussed how to setup everyone's environment
 - Went over what has already been implemented (authentication)
 - Discussed the limitations of Postman that can only have 3 people in a team in the free tier.
 - Went over how to use Swagger UI.
-- Split the backend tasks between the team.
-### Action items:
+- Split the backend tasks between the team.  
+
+**Action items:**  
 - **Oussama** to implement the class diagram ASAP
 - **Zakaria** to find a solution to the Postman problem. (Probably will save the suite on every change and send it in the dedicated Discord channel)
 
@@ -161,95 +163,96 @@ Disadvantages:
 - Decided the fields that will be used in the most important entities.
 - Got confirmation from **Chems** that the authentication is being reworked both at the frontend and backend to have OAuth2
 ### Action items:
-- Continue the development. 
-![F5AD2C1D-8732-42BF-B51C-D4B43538854D_1_105_c](https://github.com/user-attachments/assets/67071ece-7abb-49b4-83fb-ff83d2bd897e)
+- Continue the development.
+  ![F5AD2C1D-8732-42BF-B51C-D4B43538854D_1_105_c](https://github.com/user-attachments/assets/67071ece-7abb-49b4-83fb-ff83d2bd897e)
 
 ![BC3122B1-34CE-4870-A740-E482855AACA0_1_105_c](https://github.com/user-attachments/assets/343f569a-a082-4d47-8d69-b8ac6e884d6d)
 
 ## Meeting #2: October 31
-### Attendees: Abdelkader, Malek, Zakaria, Oussama, Sathu
-### Absences: Adel, Anes, Chems, Francesco, Ismail
-### Note taker: Malek
-### Duration: 30 minutes
-### Discussion:
-- Backend team was brought up to date with the discussion the frontend team had the night before.
-### Action items:
-- Continue the development. 
+**Attendees: Abdelkader, Malek, Zakaria, Oussama, Sathu**  
+**Absences: Adel, Anes, Chems, Francesco, Ismail**  
+**Note taker: Malek**  
+**Duration: 30 minutes**  
+**Discussion:**  
+- Backend team was brought up to date with the discussion the frontend team had the night before.  
+
+**Action items:**  
+- Continue the development.
 
 ## Meeting #3: November 1
-### Attendees: Adel, Anes, Chems, Francesco, Ismail
-### Absences: Abdelkader, Malek, Zakaria, Oussama, Sathu
-### Note taker: Anes
-### Duration: 90 minutes
-### Discussion:
+**Attendees: Adel, Anes, Chems, Francesco, Ismail**  
+**Absences: Abdelkader, Malek, Zakaria, Oussama, Sathu**  
+**Note taker: Anes**  
+**Duration: 90 minutes**  
+**Discussion:**  
 - Chems demoed authentication.
-- More guidelines about the UI and components to use were given.
-### Action items:
-- Continue the development. 
+- More guidelines about the UI and components to use were given.  
+
+**Action items:**  
+- Continue the development.
 
 ## Meeting #4: November 7
-### Attendees: Anes, Abdelkader, Chems, Zakaria
-### Absences: Adel, Francesco, Malek, Ismail, Oussama, Sathu
-### Note taker: Abdelkader
-### Duration: 60 minutes
-### Discussion:
+**Attendees: Anes, Abdelkader, Chems, Zakaria**  
+**Absences: Adel, Francesco, Malek, Ismail, Oussama, Sathu**  
+**Note taker: Abdelkader**  
+**Duration: 60 minutes**  
+**Discussion:**  
 - Desired features of the release 2.
 - How we will separate the work among the team
 - What to do in case we have teammates that are struggling.
 - Verified that not much of the development for iteration 4 is left to do.
 - We decided that for release 2:
-    - The entire process from the moment a project is created to the moment a freelancer accepts an offer should be complete. This means all the possible workflows when statuses are changes, applications/projects are cancelled and more. 
+    - The entire process from the moment a project is created to the moment a freelancer accepts an offer should be complete. This means all the possible workflows when statuses are changes, applications/projects are cancelled and more.
     - The entire authentication system needs to be completed. This means making sure OAuth2 with external providers is fully functional.
     - The email sending system needs to be completed and emails sent when various actions happen on the platform. (Account creation, admin notification of new projects, password reset and more)
     - The testing, particularly in the backend needs to be reworked to make use of mocks and not use real DBs.
     - On site notification system with websockets.
     - Improvement of the UI, to have everything accessible from the user viewpoint without having to navigate to hidden URLs.
-    - Start planning for the rollout of AI features.
-### Action items:
+    - Start planning for the rollout of AI features.  
+
+**Action items:**  
 - Continue the development.
 
 # Iteration 5
 ## Meeting #1: November 12
-### Attendees:
-### Absences:
-### Note taker:
-### Duration:
-### Discussion: 
-
-#### Iteration 5 - business requirements:
-
-##### Project Details
+**Attendees: Everyone**  
+**Absences: None**  
+**Note taker: Ismail**  
+**Duration: 2h**  
+**Discussion:**  
+Discussion on business requirements:
+###### Project Details
 1. **Expiration**:
-   - A project expires 1 week after creation (default).
-   - Upon expiration, the project status changes to **closed**.
-   - After being closed, it remains **publicly visible** for 3 additional days.
+    - A project expires 1 week after creation (default).
+    - Upon expiration, the project status changes to **closed**.
+    - After being closed, it remains **publicly visible** for 3 additional days.
 
 2. **Project Status**:
-   - Possible statuses: **pending**, **rejected**, **open**, **closed**.
-   - Once **closed**, a project cannot be reopened.
+    - Possible statuses: **pending**, **rejected**, **open**, **closed**.
+    - Once **closed**, a project cannot be reopened.
 
 3. **Visibility**:
-   - **Client (owner)**: Can view projects with all statuses.
-   - **Freelancers/Public**: Can only view projects that are **open** or **closed**.
+    - **Client (owner)**: Can view projects with all statuses.
+    - **Freelancers/Public**: Can only view projects that are **open** or **closed**.
 
-##### Freelancer Selection & Communication
+###### Freelancer Selection & Communication
 4. **Freelancer Selection**:
-   - A client can select **only 1 freelancer** per project.
-   - Once a freelancer is selected, the project is **closed**.
-   - Clients can view and contact multiple freelancers before making a selection.
+    - A client can select **only 1 freelancer** per project.
+    - Once a freelancer is selected, the project is **closed**.
+    - Clients can view and contact multiple freelancers before making a selection.
 
 5. **Manual Closing**:
-   - A client can manually **close** a project.
-   - Projects cannot be modified once they are **open** (approved).
+    - A client can manually **close** a project.
+    - Projects cannot be modified once they are **open** (approved).
 
-##### Information Access
+###### Information Access
 6. **Access Control**:
-   - **Client**: Can view freelancer information.
-   - **Freelancer**: Can view client information **only if selected** for the project.
+    - **Client**: Can view freelancer information.
+    - **Freelancer**: Can view client information **only if selected** for the project.
 
-##### Application Management
+###### Application Management
 7. **Application Status**:
-   - Possible statuses: **applied**, **accepted**, **rejected**.
-   - Once submitted, a freelancer's application **cannot be modified**.
-   - Freelancers can **delete** their application (via DELETE HTTP).
-   - To update an application, the freelancer must **delete** the existing one and **submit a new** application.
+    - Possible statuses: **applied**, **accepted**, **rejected**.
+    - Once submitted, a freelancer's application **cannot be modified**.
+    - Freelancers can **delete** their application (via DELETE HTTP).
+    - To update an application, the freelancer must **delete** the existing one and **submit a new** application.
