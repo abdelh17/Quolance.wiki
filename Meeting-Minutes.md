@@ -3,11 +3,11 @@
 ***
 
 # Iteration 1
-## Meeting #1 : September 9
-### Attendees : Full team
+## Meeting #1: September 9
+### Attendees: Full team
 ### Absences: None
 ### Note taker: Abdelkader
-### Duration : 45 mins
+### Duration: 45 mins
 ### Discussion:
 - Selection of the project idea, with decisions made on basic features and user types
 - Decided that we would split the team into three sub teams that would work on separate features/sides of the platform. Team 1 (Abdelkader, Oussama, Zakaria), Team 2 (Adel, Chems, Francesco), Team3 (Abdelmalek, Ismail, Sathu) and Anes would be floating between the three.
@@ -16,19 +16,19 @@
 ### Action items:
 - Abdelkader, Zakaria, Anes and Chems were tasked with evaluating different tools and frameworks to use in the project.
 
-## Meeting #2 : September 14
-### Attendees : Full team
+## Meeting #2: September 14
+### Attendees: Full team
 ### Absences: None
 ### Note taker: Adel
-### Duration : 30 mins
+### Duration: 30 mins
 ### Discussion:
 - The full team went over the project proposal and made some changes where needed. 
-
-## Meeting #3 : September 18
-### Attendees : Abdelkader, Anes, Chems, Zakaria
+## Meeting #3: September 18
+### Attendees: Abdelkader, Anes, Chems, Zakaria
 ### Absences: Abdelmalek, Oussama, Ismail, Sathu, Adel, Francesco
 ### Note taker: Chems
-### Duration : 2h
+### Duration: 2h
+
 ### Discussion:
 - It was decided that the team breakdown decided earlier (3 sub teams) would not work, at least not at the early stages of the development.
 - It was decided that the team will be split into backend and frontend for development, with Anes, Chems, Francesco, Adel and Ismail in the frontend, and Abdelkader, Abdelmalek, Oussama, Sathu and Zakaria in the backend.
@@ -76,11 +76,11 @@ Disadvantages:
 - Find the DB that will be used (Anes, Zakaria)
 
 # Iteration 2
-## Meeting #1 : October 2
-### Attendees : Full team
+## Meeting #1: October 2
+### Attendees: Full team
 ### Absences: None
 ### Note taker: Zakaria
-### Duration : 3 hours
+### Duration: 3 hours
 ### Discussion:
 - Determined the requirements
 - Discussed the difficulty posed by Okta based authentication (Abdelkader)
@@ -100,10 +100,10 @@ Disadvantages:
 ![IMG_7476](https://github.com/user-attachments/assets/b924e5e8-e78e-47b8-a530-35b09c987704)
 ![IMG_7478](https://github.com/user-attachments/assets/788fd208-b111-4025-af93-46b06a152cc4)
 
-## Meeting #2 : September 12
-### Attendees : Abdelkader, Anes, Chems
+## Meeting #2: September 12
+### Attendees: Abdelkader, Anes, Chems
 ### Note taker: Abdelkader
-### Duration : 40 mins
+### Duration: 40 mins
 ### Discussion:
 - Went through the problems faced with Okta
 1. Settings unclear about roles and profiles.
@@ -116,11 +116,11 @@ Disadvantages:
 - Decided to go back to basic Spring Security.
 
 # Iteration 3
-## Meeting #1 : October 20
-### Attendees : Abdelkader, Anes, Adel, Chems, Francesco, Ismail
+## Meeting #1: October 20
+### Attendees: Abdelkader, Anes, Adel, Chems, Francesco, Ismail
 ### Absences: Malek, Oussama, Sathu, Zakaria
 ### Note taker: Abdelkader
-### Duration : 1h30
+### Duration: 1h30
 ### Discussion:
 - Frontend meeting.
 - Split the tasks for iteration 3 and redefined our priorities.
@@ -132,8 +132,8 @@ Disadvantages:
 - Make a document to explain how to run the backend (**Abdel**)
 - Setup postman suite (**Abdel**)
 
-## Meeting #2 : October 21
-### Attendees : Abdelkader, Malek, Oussama, Sathu, Zakaria
+## Meeting #2: October 21
+### Attendees: Abdelkader, Malek, Oussama, Sathu, Zakaria
 ### Absences: Adel, Anes, Chems, Francesco, Ismail
 ### Note taker: Oussama
 ### Duration: 1h  
@@ -148,11 +148,11 @@ Disadvantages:
 - **Zakaria** to find a solution to the Postman problem. (Probably will save the suite on every change and send it in the dedicated Discord channel)
 
 # Iteration 4
-## Meeting #1 : October 30
-### Attendees : Abdelkader, Adel, Anes, Chems, Francesco, Ismail, Malek, Zakaria
+## Meeting #1: October 30
+### Attendees: Abdelkader, Adel, Anes, Chems, Francesco, Ismail, Malek, Zakaria
 ### Absences: Oussama, Sathu
 ### Note taker: Francesco
-### Duration : 3 hours
+### Duration: 3 hours
 ### Discussion:
 - Confirmed the scope of the work for the first release (ie. functionalities that will be implemented)
 - Decided to host the system if we have the time
@@ -166,32 +166,32 @@ Disadvantages:
 
 ![BC3122B1-34CE-4870-A740-E482855AACA0_1_105_c](https://github.com/user-attachments/assets/343f569a-a082-4d47-8d69-b8ac6e884d6d)
 
-## Meeting #2 : October 31
-### Attendees : Abdelkader, Malek, Zakaria, Oussama, Sathu
+## Meeting #2: October 31
+### Attendees: Abdelkader, Malek, Zakaria, Oussama, Sathu
 ### Absences: Adel, Anes, Chems, Francesco, Ismail
 ### Note taker: Malek
-### Duration : 30 minutes
+### Duration: 30 minutes
 ### Discussion:
 - Backend team was brought up to date with the discussion the frontend team had the night before.
 ### Action items:
 - Continue the development. 
 
-## Meeting #3 : November 1
-### Attendees : Adel, Anes, Chems, Francesco, Ismail
+## Meeting #3: November 1
+### Attendees: Adel, Anes, Chems, Francesco, Ismail
 ### Absences: Abdelkader, Malek, Zakaria, Oussama, Sathu
 ### Note taker: Anes
-### Duration : 90 minutes
+### Duration: 90 minutes
 ### Discussion:
 - Chems demoed authentication.
 - More guidelines about the UI and components to use were given.
 ### Action items:
 - Continue the development. 
 
-## Meeting #4 : November 7
-### Attendees : Anes, Abdelkader, Chems, Zakaria
+## Meeting #4: November 7
+### Attendees: Anes, Abdelkader, Chems, Zakaria
 ### Absences: Adel, Francesco, Malek, Ismail, Oussama, Sathu
 ### Note taker: Abdelkader
-### Duration : 60 minutes
+### Duration: 60 minutes
 ### Discussion:
 - Desired features of the release 2.
 - How we will separate the work among the team
@@ -206,4 +206,13 @@ Disadvantages:
     - Improvement of the UI, to have everything accessible from the user viewpoint without having to navigate to hidden URLs.
     - Start planning for the rollout of AI features.
 ### Action items:
-- Continue the development. 
+- Continue the development.
+
+# Iteration 5
+## Meeting #1: November 12
+### Attendees:
+### Absences:
+### Note taker:
+### Duration:
+### Discussion: 
+- Iteration 5 business requirements: 
