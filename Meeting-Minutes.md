@@ -13,7 +13,7 @@
 - Decided that we would split the team into three sub teams that would work on separate features/sides of the platform. Team 1 (Abdelkader, Oussama, Zakaria), Team 2 (Adel, Chems, Francesco), Team3 (Abdelmalek, Ismail, Sathu) and Anes would be floating between the three.
 - Abdelkader is team lead.
 - Split the project proposal into different parts to complete it by the deadline.
-### Action items:
+** Action items:
 - Abdelkader, Zakaria, Anes and Chems were tasked with evaluating different tools and frameworks to use in the project.
 
 ## Meeting #2: September 14
