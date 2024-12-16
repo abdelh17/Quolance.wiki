@@ -257,3 +257,37 @@ Discussion on business requirements:
        - Once submitted, a freelancer's application **cannot be modified**.
        - Freelancers can **delete** their application (via DELETE HTTP).
        - To update an application, the freelancer must **delete** the existing one and **submit a new** application.
+
+# Iteration 6
+## Meeting #1: December 3
+**Attendees: Everyone - 1**  
+**Absences: Oussama**  
+**Note taker: Francesco**  
+**Duration: 1h**  
+**Discussion:**  
+- Introduction of Fadi, new member in the team.
+- Separation of tasks in iteration 6, especially considering that it falls at the end of the semester during finals, and partly during the holidays.
+- It was decided that:
+  - Malek and Sathu would work on the file storage system, for phots and maybe documents.
+  - Chems would work on the notification system using web sockets with Abdel and Zakaria.
+  - Adel will lead the blog/feed section part of the project. He will work with Oussama and Fadi.
+  - Abdel will write integration tests and make them work in GitHub Actions.
+  - Anes will continue on the dashboards.
+  - Francesco will work on the user settings page.
+  - Anes and Zakarias will work on the profile pages.
+  - Ismail will rework the authentication workflow in the frontend.
+- Adel is to give his plan for the blog to Abdel after the finals.
+- Abdel is to hold a meeting with Adel, Oussama and Fadi to discuss the blog/feed feature.
+
+## Meeting #2: December 11
+**Attendees: Abdel, Adel, Fadi, Oussama**  
+**Absences: The rest of the team**  
+**Note taker: Abdel**  
+**Duration: 20mins**  
+**Discussion:**  
+- High level description of the feature was given by Abdel.
+- We want a page where users can publish and read posts.
+- Users would need to be authenticated to access the feature.
+- Users would be able to write, read, update, delete posts. They will also be able to comment and react to other people's posts.
+- The team can take inspiration from how other platforms like Facebook, Twitter, Reddit and others do it.
+- Adel is to discuss with Fadi about the backend-frontend coordination.
