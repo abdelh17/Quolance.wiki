@@ -28,7 +28,7 @@ The **Domain Model** captures the core entities and relationships within the sys
 The **Domain Model** sets the foundation for the system by organizing these entities and their interactions in a way that supports seamless collaboration between users.
 
 **Domain Model Diagram**:
-![Copy of System Architecture Diagrams-Domain Model drawio](https://github.com/user-attachments/assets/ac261ff8-2bb2-4624-bd0c-9b32a35d5128)
+![Copy of System Architecture Diagrams-Domain Model drawio](https://github.com/user-attachments/assets/1269e980-d469-44d7-803c-85bb50c656ec)
 
 ---
 
