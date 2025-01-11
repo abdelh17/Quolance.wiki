@@ -291,3 +291,33 @@ Discussion on business requirements:
 - Users would be able to write, read, update, delete posts. They will also be able to comment and react to other people's posts.
 - The team can take inspiration from how other platforms like Facebook, Twitter, Reddit and others do it.
 - Adel is to discuss with Fadi about the backend-frontend coordination.
+
+# Iteration 7
+## Meeting #1: December 31
+**Attendees: Everyone**  
+**Absences: None**  
+**Note taker: Abdelkader**  
+**Duration: 1h**  
+**Discussion:**  
+- Separation of tasks in iteration 7
+- The team went through a walkthrough of the app to see what is missing and what needs to be fixed.
+- We targeted that after release 2, most of the work left should be AI related and to add extra features, meaning that the application needs to be functional and ready for real users at the end of iteration 2.
+- Deployment should try to be tackled in iteration 7, at the latest before release 2. (Abdel)
+- It was discussed how paging is going to be necessary moving forward, to only return from the backend subsets of the data. (Malek, Sathu)
+- Since most of the highlighted issues from th walkthrough have to do with the frontend, Anes and Ismail are the ones in charge of fixing them.
+- We need to remove userIds from our endpoints and start using a username. Zakaria will handle this part.
+- If there is time and if it is not too complex for our current work, Zakaria will make it so that our entities have a UUID instead of a regular id.
+
+## Meeting #2: Jan 7
+**Attendees: Abdel, Adel, Oussama**  
+**Absences: The rest of the team**  
+**Note taker: Abdel**  
+**Duration: 1h**  
+**Discussion:**  
+- Abdel checked progress of blog feature with Adel and Oussama for the backend.
+- Abdel gave comments about the next steps for the feature. 
+- Adel was tasked with removing the Thread View components, as they are not relevant to our platform.
+- Adel was also tasked with writing tests.
+- Oussama was tasked with working on the comments and reactions on posts.
+- It was decided to wait for iteration 8 before seriously tackling the code smells detected by Sonar.
+- Adel is going to work with Fadi next iteration on the frontend of the blog feature, since Fadi can't do it all alone.
