@@ -28,7 +28,7 @@ The **Domain Model** captures the core entities and relationships within the sys
 The **Domain Model** sets the foundation for the system by organizing these entities and their interactions in a way that supports seamless collaboration between users.
 
 **Domain Model Diagram**:
-![Blog Architecture Diagram-Page-1 drawio](https://github.com/user-attachments/assets/f493d849-397a-4cc9-be1c-3e12c1769448)
+![Blog Architecture Diagram-Page-1 drawio](https://github.com/user-attachments/assets/bccf3378-69d8-487f-9a88-8034769050f4)
 
 ---
 
@@ -48,8 +48,7 @@ The **Class Diagram** provides a detailed look at the structure of the system by
 Each class encapsulates the logic and data required for the system to function. The **Class Diagram** also shows relationships between these classes, including associations like **Project** having multiple **Applications** or **Clients** having multiple **Projects**.
 
 **Class Diagram**:
-![Copy of System Architecture Diagrams-Class Diagram drawio](https://github.com/user-attachments/assets/00e833b4-954f-4510-91c4-a3e0875ac294)
-
+![System Architecture Diagrams-Class Diagram drawio](https://github.com/user-attachments/assets/d5ca43e7-1f7a-41e3-9baa-248cbd4550c5)
 
 ---
 
