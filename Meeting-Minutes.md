@@ -321,3 +321,26 @@ Discussion on business requirements:
 - Oussama was tasked with working on the comments and reactions on posts.
 - It was decided to wait for iteration 8 before seriously tackling the code smells detected by Sonar.
 - Adel is going to work with Fadi next iteration on the frontend of the blog feature, since Fadi can't do it all alone.
+
+# Iteration 8
+## Meeting #1: January 14
+**Attendees: Everyone**  
+**Absences: None**  
+**Note taker: Zakaria**  
+**Duration: 1h**  
+**Discussion:**  
+- Separation of tasks in iteration 8
+- Discussion on the tests held with friends
+- We decided to push the deployment to after the release until we address their comments.
+- Main problem they had was when registering, they do not get any real feedback after they validate their email, the whole process is confusing, they are not brought back to the main page. To be fixed later.
+- Decided to still look at how we will deploy, but not do it yet.
+- We decided to deploy the backend on a VPS, provider TBD. The frontend will likely go on Vercel, since they are the ones who developed NextJs. The database will go on Neon and we still need to look into SMTP providers.
+- We discussed the need to write clean code and everyone in the backend will from now on use the SonarQube for IDE plugin on IntelliJ.
+- Adel and Oussama were tasked with updating the class diagram and domain model.
+- Malek was tasked with determining the most important unit test in the backend.
+- Abdelkader was tasked with determining the 2 most important integration tests in the backend.
+- Francesco was tasked with continuing on the frontend tests and determining the 2 most important e2e tests in the frontend.
+- Everyone gave an update on their tasks.
+- We determined that the next step after the release would be deployment ASAP and starting on the AI features as soon as possible.
+- Adel, Fadi, Oussama and Abdelkader had a discussion about the blog, where they decided to implement the search feature of the blog in the next iteration if they start running out of time.
+
