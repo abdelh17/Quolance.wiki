@@ -17,6 +17,7 @@ This section provides a breakdown of the infrastructure and tools required for d
 - **Code Editor / IDE:** Visual Studio Code, IntelliJ IDEA
 - **Version Control:** GitHub for code repository, collaboration, and issue tracking  
 - **Continuous Integration:** GitHub Actions for CI/CD pipelines  
+- **Code quality:** SonarCloud for code smells, security issues and test coverage on the pipeline. _SonarQube for IDE_ plugin for local development.
 - **Containerization:** Docker for containerizing the application and simulating external services (e.g., DB, APIs, SMTP server).
 
 ## 3. Databases
@@ -27,13 +28,13 @@ This section provides a breakdown of the infrastructure and tools required for d
 - **Authentication:** OAuth2 (SSO) to ensure secure access.
 
 ## 5. Libraries and Dependencies
-- **Testing:** JUnit / Mockito for unit tests; Cypress for end-to-end tests  
-- **Logging and Monitoring:** Datadog for system health monitoring and alerts
+- **Testing:** JUnit / Mockito for unit tests; Testcontainers for integration tests, JaCoCo fro code coverage, Cypress for end-to-end tests  
+- **Logging and Monitoring:** SL4J
 - **API Documentation:** Swagger UI and Postman to generate API documentation and test endpoints.
 
 ## 6. Deployment Tools
-- **Container Orchestration:** Kubernetes
-- **Hosting Platform:** AWS 
+- **Hosting Platform:** VPS on Hostinger, Vercel, NeonDB
+- **SMTP Server:** Container locally, Sendgrid in production 
 - **CI/CD Pipelines:** GitHub Actions configured for automated builds, tests, and deployments
 
 ## 7. Project Management Tools
@@ -45,6 +46,7 @@ This section provides a breakdown of the infrastructure and tools required for d
 - **Branching Strategy:** Trunk-based development  
 - **Code Review:** Pull requests on GitHub, with assigned reviewers and approval checks. Codeowners are assigned for different parts of the application, and their approval is **mandatory**.  
 - **Automated Testing:** Triggered by each pull request using GitHub Actions
+- **Code Quality scan:** Triggered on each pull request on the main branch by GitHub Actions, and on the main branch after merging.
 
 ## 9. Infrastructure (visualized)
 ![image](https://github.com/user-attachments/assets/b1b9e403-72da-47d6-98e8-6d58075b1fd4)
