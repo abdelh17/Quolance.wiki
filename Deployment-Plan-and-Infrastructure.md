@@ -2,13 +2,15 @@
 
 Every 2 iterations, the team will review what was produced to assess the progress of the project. The internal stakeholders will sign off.
 
-The deployment on the cloud will happen just after the first release.
-
 At each release, the stakeholders will review the functionalities and determine whether they are satisfying, need more work or if they want to change some requirements.
 
-Family and/or friends will get to try the platform sometime between Release 1 (nov 10) and Release 2 (jan 26)
+The deployment on the cloud will happen just after the second release, when the platform will be stable and tested locally by friends and family.
 
-A beta release is to be planned later on in the project.
+Family and/or friends will get to try the platform sometime between Release 1 (nov 10) and Release 2 (jan 26).
+
+The platform was tested by friends and family during the month of January, under supervision. They left comments on what they think needs to be improved and a meeting will be planned by the team to discuss the recommendations after the second release to address the concerns and deploy a first version.
+
+The activities related to deployment are already underway, with decisions taken to host the Springboot backend on a VPS hosted on Hostinger, the database hosted on Neon and the frontend on Vercel. Caddy will be used on the VPS. The SMTP server that will be used is temporarily Sendgrid, while we evaluate how many emails need to be sent and how this provider allows us to scale.
 
 **Deployment diagram**
 
