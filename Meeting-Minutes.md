@@ -344,3 +344,33 @@ Discussion on business requirements:
 - We determined that the next step after the release would be deployment ASAP and starting on the AI features as soon as possible.
 - Adel, Fadi, Oussama and Abdelkader had a discussion about the blog, where they decided to implement the search feature of the blog in the next iteration if they start running out of time.
 
+# Iteration 9
+## Meeting #1: January 28
+**Attendees: Everyone**  
+**Absences: None**  
+**Note taker: Malek**  
+**Duration: 1h**  
+**Discussion:**  
+- Separation of tasks in iteration 9
+- We had in the previous iteration decided to delay the deployment of the platform while we fix some major issues. We highlighted these issues in the meeting and assigned them to someone to fix so we can deploy.
+- We decided to move away from Hostinger for the hosting platform for the backend and instead host the VPS on Oracle Cloud Platform. The database will be hosted on Supabase, the SMTP server is Postmark. These were selected because we found a free tier with Oracle Cloud. For now, we still plan on keeping the frontend on Vercel.
+- Discussed the development of AI features and decided that it will be started in this iteration, or the next if there is not enough time.
+- **Zakaria** will be in charge of coordinating the AI features.
+- **Malek** and **Sathu** are in charge of implementing a rate limiter solution.
+- **Ismail** is in charge of fixing the UI issues.
+- **Anes** is in charge of adding and improving the pages for unauthenticated users.
+- **Adel**, **Fadi** and **Oussama** are responsible for the blog.
+- **Abdel** is in charge of fixing backend defects and changing the generation method for IDs.
+- **Francesco** is in charge of connecting the code coverage of Cypress tests to the Sonar scan that runs in the pipeline.
+
+## Meeting #2: January 29
+**Attendees: Adel, Fadi, Oussama**  
+**Absences: Everyone else**  
+**Note taker: Fadi**  
+**Duration: 1h**  
+**Discussion:**  
+- Run through the features of the blog.
+- Separation of tasks.
+- Found bugs to fix.
+- Fadi let Adel and Oussama know about the endpoints that need changes or about new endpoints he needs.
+- Design decisions.
