@@ -7,8 +7,8 @@ This page provides an overview of the spending associated with the development o
 | **Category**         | **Item/Service**               | **Description**                          | **Cost ($)** | **Date Purchased** |
 |-----------------------|--------------------------------|------------------------------------------|--------------|--------------------|
 | Hosting              | Oracle Cloud VM Instance      | Free tier - pay as you go (ARM based instance with 4 OCPU's and 24 GB RAM)               | 0.00         | 2024-01-04        |
-| Domain Registration  | Porkbun Domain Registration   | Annual domain registration               | 10.06 (annualy)          | 2025-01-30        |
-| Email Service        | Porkbun Email Service         | Email service with custom domain        | 12.00 (annualy)    | 2025-01-29        |
+| Domain Registration  | Porkbun Domain Registration   | Annual domain registration               | 10.06 (annually)          | 2025-01-30        |
+| Email Service        | Porkbun Email Service         | Email service with custom domain        | 12.00 (annually)    | 2025-01-29        |
 | Email Infrastructure | Postmark SMTP Server          | SMTP server for transactional emails    | 0.00         | 2025-02-02        |
 
 ## Total Spending
