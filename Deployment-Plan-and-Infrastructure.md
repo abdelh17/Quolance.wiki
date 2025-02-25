@@ -10,7 +10,9 @@ Family and/or friends will get to try the platform sometime between Release 1 (n
 
 The platform was tested by friends and family during the month of January, under supervision. They left comments on what they think needs to be improved and a meeting will be planned by the team to discuss the recommendations after the second release to address the concerns and deploy a first version.
 
-The activities related to deployment are already underway, with decisions taken to host the Springboot backend on a VPS hosted on Hostinger, the database hosted on Neon and the frontend on Vercel. Caddy will be used on the VPS. The SMTP server that will be used is temporarily Sendgrid, while we evaluate how many emails need to be sent and how this provider allows us to scale.
+~~The activities related to deployment are already underway, with decisions taken to host the Springboot backend on a VPS hosted on Hostinger, the database hosted on Neon and the frontend on Vercel. Caddy will be used on the VPS. The SMTP server that will be used is temporarily Sendgrid, while we evaluate how many emails need to be sent and how this provider allows us to scale.~~
+
+The backend is deployed on a virtual private server (VPS) hosted on Oracle Cloud Platform. The database is hosted on Supabase and the frontend on Vercel. The SMTP server that is used is Postmark. Environment variables are securely encrypted and communicated to the VM during the CI/CD pipeline process. Remaining secrets are securely stored in GitHub Secrets. Deployment is automated to update the version on the VM whenever changes are made to the main branch. Our deployed site is the following: [quolance.com](https://quolance.com)
 
 **Deployment diagram**
 
