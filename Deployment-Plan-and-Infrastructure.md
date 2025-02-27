@@ -6,7 +6,7 @@ At each release, the stakeholders will review the functionalities and determine 
 
 The deployment on the cloud will happen just after the second release, when the platform will be stable and tested locally by friends and family.
 
-Family and/or friends will get to try the platform sometime between Release 1 (nov 10) and Release 2 (jan 26).
+Family and/or friends will get to try the platform sometime between Release 1 (nov 10) and Release 2 (jan 26). (They did on our computers. The real tests happen between release 2 and 3)
 
 The platform was tested by friends and family during the month of January, under supervision. They left comments on what they think needs to be improved and a meeting will be planned by the team to discuss the recommendations after the second release to address the concerns and deploy a first version.
 
