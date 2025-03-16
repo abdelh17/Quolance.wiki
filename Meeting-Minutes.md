@@ -374,3 +374,35 @@ Discussion on business requirements:
 - Found bugs to fix.
 - Fadi let Adel and Oussama know about the endpoints that need changes or about new endpoints he needs.
 - Design decisions.
+
+# Iteration 11
+## Meeting #1: February 25
+**Attendees: Everyone**  
+**Absences: None**  
+**Note taker: Abdel**  
+**Duration: 1h**  
+**Discussion:**  
+- Separation of tasks in iteration 11
+- Discussion on chat system feature
+- Overview of current state of the project
+- Discussion between frontend devs to fix some UI issues.
+- Discussed the results we got from our current users and how we plan on integrating new users to our testing.
+- Decided that at the end of this iteration, we would ask more friends to try the application and flag issues, if any.
+
+# Iteration 12
+## Meeting #1: March 10
+**Attendees: Everyone**  
+**Absences: None**  
+**Note taker: Zakaria**  
+**Duration: 1h**  
+**Discussion:**  
+- Separation of tasks in iteration 11
+- Discussion on where to add notifications
+- Discussion on replacing GitHub authentication because private email addresses do not work well.
+- Discussed a bug where clients see in their dashboard projects that belong to other clients. (Highlighted by an external user)
+- Discussion on the chat system, and who it should be available to (decided that it is only between freelancer and client accounts, no FL-> FL or CL->CL)
+- Added a QA person (Oussama) to test the application in prod and local environments, creating multiple accounts and performing common actions to try and find defects before they occur.
+- Moved Oussama away from the blog, as it needs to be done this iteration. Adel works on reporting blog posts and their verification by admins, while Fadi completes the UI.
+- Spoke about the chatbot and the possibility to downsize it, depending on how the development goes.
+
+
