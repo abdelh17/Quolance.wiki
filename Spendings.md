@@ -10,7 +10,7 @@ This page provides an overview of the spending associated with the development o
 | Domain Registration  | Porkbun Domain Registration   | Annual domain registration               | 10.06 (annually)          | 2025-01-30        |
 | Email Service        | Porkbun Email Service         | Email service with custom domain        | 12.00 (annually)    | 2025-01-29        |
 | Email Infrastructure | Postmark SMTP Server          | SMTP server for transactional emails    | 0.00         | 2025-02-02        |
-| UI  | Tailwind UI components       | UI components using tailwind   |55.00         | 2024-10-11        |
+| UI  | Tailwind UI components       | UI components built with tailwind CSS    |55.00         | 2024-10-11        |
 
 
 ## Total Spending
