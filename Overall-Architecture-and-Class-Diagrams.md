@@ -66,12 +66,14 @@ The **Overall Architecture Design** outlines the high-level structure of the fre
 ### Data Flow:
 1. **Clients** and **Freelancers** interact with the platform through the **Frontend**, submitting requests for actions like project creation, application submission, and messaging.
 2. The **Backend** processes these requests, communicates with the **Database** to retrieve or store relevant data, and interacts with the **Machine Learning Model** for intelligent matching, and recommandations.
+3. When a project is created, the **Recommendation Engine** generates semantic embeddings of the project's requirements and matches them against freelancer profile embeddings. It computes similarity scores and provides a ranked list of suitable freelancer recommendations back to the Frontend.
 
 
 This architecture ensures a scalable and efficient system where users can seamlessly collaborate, communicate, and manage their work.
 
 **Architecture Diagram**:
-![Copy of System Architecture Diagrams-Architecture Diagram drawio](https://github.com/user-attachments/assets/c681f3ad-c613-4cac-9b54-c5bae9a956ec)
+
+![v3-diag-quolance](https://github.com/user-attachments/assets/b3d81226-0d7b-4a3a-adac-eb10b0b08a51)
 
 
 ---
