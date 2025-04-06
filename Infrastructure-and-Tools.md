@@ -22,7 +22,6 @@ This section provides a breakdown of the infrastructure and tools required for d
 
 ## 3. Databases
 - **Primary Database:** PostgreSQL
-- **In-memory Caching:** Redis
 
 ## 4. Security
 - **Authentication:** OAuth2 (SSO) to ensure secure access.
@@ -33,7 +32,7 @@ This section provides a breakdown of the infrastructure and tools required for d
 - **API Documentation:** Swagger UI and Postman to generate API documentation and test endpoints.
 
 ## 6. Deployment Tools
-- **Hosting Platform:** VPS on Oracle Cloud Platform , Vercel, NeonDB
+- **Hosting Platform:** VPS on ~~Oracle Cloud Platform~~ (until April 2nd) Hostinger , Vercel, NeonDB
 - **SMTP Server:** Container locally, Postmark in production 
 - **CI/CD Pipelines:** GitHub Actions configured for automated builds, tests, and deployments
 
