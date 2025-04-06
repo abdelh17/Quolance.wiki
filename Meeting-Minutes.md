@@ -396,7 +396,7 @@ Discussion on business requirements:
 **Note taker: Zakaria**  
 **Duration: 1h**  
 **Discussion:**  
-- Separation of tasks in iteration 11
+- Separation of tasks in iteration 12
 - Discussion on where to add notifications
 - Discussion on replacing GitHub authentication because private email addresses do not work well.
 - Discussed a bug where clients see in their dashboard projects that belong to other clients. (Highlighted by an external user)
@@ -404,5 +404,44 @@ Discussion on business requirements:
 - Added a QA person (Oussama) to test the application in prod and local environments, creating multiple accounts and performing common actions to try and find defects before they occur.
 - Moved Oussama away from the blog, as it needs to be done this iteration. Adel works on reporting blog posts and their verification by admins, while Fadi completes the UI.
 - Spoke about the chatbot and the possibility to downsize it, depending on how the development goes.
+
+# Iteration 13
+## Meeting #1: March 24
+**Attendees: Everyone**  
+**Absences: None**  
+**Note taker: Abdel**  
+**Duration: 1h**  
+**Discussion:**  
+- Separation of tasks in iteration 13
+- Discussed the end of the project.
+- Assigned testing tasks to everyone in the team. Everyone is responsible for testing that the app works well and that there are no problems. If any bugs are found, they need to be flagged.
+- **Abdelkader** talked about the test users feedback.
+- **Chems** talked about changing the UI and adding AI features.
+- Reminded the team of the capstone poster presentation
+- Discussed the poster and who would design it.
+
+## Meeting #2: March 31
+**Attendees: Rest of the team**  
+**Absences: Adel**  
+**Note taker: Abdel**  
+**Duration: 30mins**  
+**Discussion:**  
+- Discussion on bugs found.
+- Review of the poster and modifications.
+![image](https://github.com/user-attachments/assets/d21ea840-6b9b-4450-91df-f10b51db23ec)
+
+
+## Meeting #3: April 3
+**Attendees: Rest of the team**  
+**Absences: Adel**  
+**Note taker: Abdel**  
+**Duration: 10mins**  
+**Discussion:**  
+- After presentation congratulations
+- Recap of the few tasks left
+- Group photo!
+![image](https://github.com/user-attachments/assets/e1ade30b-4f3d-4822-a07d-0b399c34b5fb)
+
+
 
 
