@@ -440,7 +440,7 @@ Discussion on business requirements:
 - After presentation congratulations
 - Recap of the few tasks left
 - Group photo!
-![image](https://github.com/user-attachments/assets/e1ade30b-4f3d-4822-a07d-0b399c34b5fb)
+![image](https://github.com/user-attachments/assets/356a2580-cfbc-43f4-9643-b456e03b7e18)
 
 
 
