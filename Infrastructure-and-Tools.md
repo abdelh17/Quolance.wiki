@@ -50,4 +50,4 @@ This section provides a breakdown of the infrastructure and tools required for d
 
 
 ## 9. Infrastructure (visualized)
-![image](https://github.com/user-attachments/assets/b1b9e403-72da-47d6-98e8-6d58075b1fd4)
+![v3-diag-quolance](https://github.com/user-attachments/assets/b3d81226-0d7b-4a3a-adac-eb10b0b08a51)
