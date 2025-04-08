@@ -32,7 +32,7 @@ This section provides a breakdown of the infrastructure and tools required for d
 - **API Documentation:** Swagger UI and Postman to generate API documentation and test endpoints.
 
 ## 6. Deployment Tools
-- **Hosting Platform:** VPS on ~~Oracle Cloud Platform~~ (until April 2nd) Hostinger , Vercel, NeonDB
+- **Hosting Platform:** VPS on ~~Oracle Cloud Platform~~ (until April 2nd) Hostinger , Vercel, Supabase
 - **SMTP Server:** Container locally, Postmark in production 
 - **CI/CD Pipelines:** GitHub Actions configured for automated builds, tests, and deployments
 
@@ -46,7 +46,7 @@ This section provides a breakdown of the infrastructure and tools required for d
 - **Code Review:** Pull requests on GitHub, with assigned reviewers and approval checks. Codeowners are assigned for different parts of the application, and their approval is **mandatory**.  
 - **Automated Testing:** Triggered by each pull request using GitHub Actions
 - **Code Quality scan:** Triggered on each pull request on the main branch by GitHub Actions, and on the main branch after merging.
-- **Automated deployment:** **Backend:** triggered after new code is merged to the main branch. **Frontend:** A preview environment is set up on each PR to ensure the main site will not break. 
+- **Automated deployment:** **Backend:** triggered after new code is merged to the main branch, after tests successfully pass. **Frontend:** A preview environment is set up on each PR to ensure the main site will not break. 
 
 
 ## 9. Infrastructure (visualized)
