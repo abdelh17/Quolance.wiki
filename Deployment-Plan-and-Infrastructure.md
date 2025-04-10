@@ -18,4 +18,7 @@ The night before the capstone presentations in the EV atrium, so on April 2nd, O
 
 **Deployment diagram**
 
-![deploymentdiagram](https://github.com/user-attachments/assets/a5ad2f4f-ed2b-4afa-848c-98020f7a6adf)
+
+![XPBDJiCm48JlUOfLxuLxL4NDZw2HAXIKt107rt6Z1MD7tWsbGhmxJYXfL8ZgwywtunbxJImSTsywCBPMi4WrAiCB-0p0dwV4sGCfzmohLQtUKQee2hw2a_REMSFArAFwGNtmpGj1tBOQfM2qfYUz0Uw5PCyEiagWFg2f8ItBVgvnvuGxJbSdGhvEDvUjGzD0OYrVsvvqX4OHmTOsA2yK](https://github.com/user-attachments/assets/857a709b-012a-4937-bbb1-d9935b9d13cb)
+
+
